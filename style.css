@@ -1,0 +1,136 @@
+* {
+    font-family: Georgia;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+   
+}
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; 
+    background-color: rgb(255, 255, 255);
+    margin: 0;
+    
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    background-color: orangered;
+    padding: 10px;
+    transition: top 0.3s;
+    height: 150px ;
+   
+
+}
+
+.header .logo {
+    margin-right: 10px;
+}
+
+.header h1 {
+    font-size: 25px;
+    text-align: left;
+    font-family: 'Trebuchet MS';
+  
+}
+
+.main-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+    padding-top: 80px; 
+    padding-bottom: 40px; 
+}
+
+
+
+footer{
+    background-color: #000000;
+    color:rgb(204, 193, 193);
+    width:1300px;
+    padding: 10px;
+    
+}
+
+.socialicons a{
+   text-decoration: none;
+   margin:10px;
+   border-radius: 35%;
+   background-color: rgb(255, 255, 255);
+   padding: 7px;
+
+}
+
+.footer-buttom{
+    margin: auto;
+    margin-top:10px ;
+    text-align: center;
+}
+
+.footer-contact{
+    text-align: center;
+}
+
+.containerfood {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; 
+    gap: 20px; 
+    padding: 20px;
+}
+
+.foods {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 16px;
+    text-align: center;
+    width: 250px; 
+}
+
+.foods img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    cursor: pointer;
+     
+    
+}
+
+.foods p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.foods button {
+    background-color:orangered;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.foods button:hover {
+    background-color: #f51212;
+}
+
+

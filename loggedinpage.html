@@ -1,0 +1,175 @@
+ <!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>loggedin Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="styles2.css">
+    <link rel="stylesheet" href="login.html"> 
+    <link rel="stylesheet" href="order.html">
+</head>
+<body>
+
+    <header class="header">
+        <img src="kitchenmasterlogo.png" class="logo" width="150px" alt="Kitchen Master Logo">
+                 <h1>KITCHEN MASTER CHOPS</h1>    <div class="menu-icon" onclick="toggleNav()">
+                  <i class="fa-solid fa-bars"></i>
+              </div>          
+    </header> 
+
+    <div id="mySidebar" class="sidebar">
+      <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+      <a href="#">Profile</a>
+      <a href="#">Order History</a>
+      <a href="#">Favorites</a>
+      <a href="#">Contact </a>
+      <a href="#">Logout</a>
+  </div>
+
+<div class="containerfood">
+           <div class="foods">
+                  <img  src="friedrice.jpg" alt="kitchen master fried rice">
+                  <p>Fried Rice</p>
+                  <p>PRICE: 30GHC</p>
+                  <button onclick="location.href= 'order.html'"><p>ORDER NOW</p></button>
+           </div>
+
+          
+
+          <div class="foods">
+                <img  src="jollof.jpg" alt="kitchen master jollof rice">
+                <p>Jollof</p>
+                <p>PRICE: 30GHC</p>
+                <button onclick="location.href= 'order.html'"><p>ORDER NOW</p></button>
+          </div>
+
+          <div class="foods">
+                <img src="specialrice.jpg" alt="kitchen master special rice">
+                <p>Special Rice</p>
+                <p>PRICE: 30GHC</p>
+                <button onclick="location.href= 'order.html'"><p>ORDER NOW</p></button>
+          </div>
+
+          <div class="foods">
+                <img src="ricewithchicken.jpg" alt="kitchen master rice with kitchen">
+                 <p>Rice with Chicken</p>
+                <p>PRICE: 30GHC</p>
+                <button onclick="location.href= 'order.html'"><p>ORDER NOW</p></button>
+          </div>
+
+          <div class="foods">
+               <img src="fufu.jpg" alt="kitchen master fufu">
+               <p>Fufu</p>
+               <p>PRICE: 30GHC</p>
+               <button onclick="location.href= 'order.html'"><p>ORDER NOW</p></button>
+          </div>
+
+
+         <div class="foods">
+               <img src="fufuandtilapia.jpg" alt="kitchen master fufu and tilapia">
+               <p>Fufu with Tilapia</p>
+               <p>PRICE: 30GHC</p>
+               <button onclick="location.href= 'order.html'"><p>ORDER NOW</p></button>
+         </div>
+         <div class="foods">
+            <img src="fufuf22.jpg" alt="kitchen master fufu">
+            <p>Fufu</p>
+            <p>PRICE: 30GHC</p>
+            <button onclick="location.href= 'order.html'"><p>ORDER NOW</p></button>
+      </div>
+      <div class="foods">
+        <img src="fufu11.jpg" alt="kitchen master fufu">
+        <p>Fufu</p>
+        <p>PRICE: 30GHC</p>
+        <button onclick="location.href= 'order.html'"><p>ORDER NOW</p></button>
+      </div>
+
+      <div class="foods">
+        <img src="fufu11.jpg" alt="kitchen master fufu">
+        <p>Fufu</p>
+        <p>PRICE: 30GHC</p>
+        <button onclick="location.href= 'order.html'"><p>ORDER NOW</p></button>
+      </div>
+
+      <div class="foods">
+        <img src="fufu11.jpg" alt="kitchen master fufu">
+        <p>Fufu</p>
+        <p>PRICE: 30GHC</p>
+        <button onclick="location.href= 'order.html'"><p>ORDER NOW</p></button>
+      </div>
+
+      <div class="foods">
+        <img src="fufu11.jpg" alt="kitchen master fufu">
+        <p>Fufu</p>
+        <p>PRICE: 30GHC</p>
+        <button onclick="location.href= 'order.html'"><p>ORDER NOW</p></button>
+      </div>
+
+      <div class="foods">
+        <img src="fufu11.jpg" alt="kitchen master fufu">
+        <p>Fufu</p>
+        <p>PRICE: 30GHC</p>
+        <button onclick="location.href= 'order.html'"><p>ORDER NOW</p></button>
+      </div>
+
+ <div>
+
+
+ <footer >
+    <section class="footer">
+            
+            <div class="footer-menu" id="footer-menu">
+                <h3>Menu</h3>
+                <a href="#">Jollof Rice</a><br>
+                <a href="#">Fried Rice</a><br>
+                <a href="#">Zongo Rice </a><br>
+                <a href="#">Fufu</a>
+            </div>
+            
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p>Accra:</p>
+                <p>Sunyani:</p>
+            </div>
+            
+         <div class="footer-social">
+            <div class="socialicons">
+                <a href="#"><i class='fab fa-facebook' ></i></a>
+                <a href="#"><i class='fab fa-x' ></i></a>
+                <a href="#"><i class='fab fa-instagram' ></i></a>
+                <a href="#"><i class='fab fa-tiktok' ></i></a>
+                <a href="#"><i class='fab fa-whatsapp' ></i></a>
+            
+            </div>
+        </div>
+
+            <div class="footer-buttom">
+               <p>Copyright &copy;2024,  Kitchenmasterchops</p>
+            </div>
+  </section>
+ </footer>
+        
+
+ <script>
+  function toggleNav() {
+      const sidebar = document.getElementById("mySidebar");
+      if (sidebar.style.width === "250px") {
+          sidebar.style.width = "0";
+      } else {
+          sidebar.style.width = "250px";
+      }
+  }
+
+  function closeNav() {
+      document.getElementById("mySidebar").style.width = "0";
+  }
+</script>
+
+
+
+</body>
+</html>
+-->

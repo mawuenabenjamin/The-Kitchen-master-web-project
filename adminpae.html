@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+   
+</head>
+<body>
+    <h2>Admin Dashboard - Orders</h2>
+    <table id="ordersTable">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Delivery/Pickup</th>
+                <th>Address</th>
+                <th>Special Instructions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Orders will be loaded here dynamically -->
+        </tbody>
+    </table>
+
+    <script>
+        // Fetch orders from the server
+        async function loadOrders() {
+            try {
+                const response = await fetch('/api/orders'); // API route for fetching orders
+                const orders = await response.json();
+
+                const tableBody = document.getElementById('ordersTable').querySelector('tbody');
+                tableBody.innerHTML = '';
+
+                orders.forEach(order => {
+                    const row = `<tr>
+                        <td>${order.name}</td>
+                        <td>${order.email}</td>
+                        <td>${order.phone}</td>
+                        <td>${order.deliveryPickup}</td>
+                        <td>${order.address || 'N/A'}</td>
+                        <td>${order.specialInstructions || 'None'}</td>
+                    </tr>`;
+                    tableBody.innerHTML += row;
+                });
+
+            } catch (error) {
+                console.error('Error loading orders:', error);
+            }
+        }
+
+        window.onload = loadOrders;
+    </script>
+</body>
+</html>
